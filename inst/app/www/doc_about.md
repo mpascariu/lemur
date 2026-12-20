@@ -12,7 +12,7 @@ The Sustainable Development Goals (SDGs) were set in 2015 with many specific tar
 ---
 #### Updates and news
 
-**Monitor Version:** 2.2.2
+**Monitor Version:** 2.2.3
 **Last Update:** 2026-12-20
 
 

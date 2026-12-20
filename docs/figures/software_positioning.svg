@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 660" width="980" height="660" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">Positioning of lemur among related mortality and health-impact tools</title>
+  <desc id="fig-desc">Qualitative two-axis map. The horizontal axis is the scenario input: intervention coverage or risk-factor change on the left, direct cause- or age-specific mortality change on the right. The vertical axis is the returned output: deaths, burden or forecasts at the bottom, life expectancy with age and cause decomposition at the top. lemur sits in the upper right. PROLONGER sits in the middle right. DYNAMO-HIA sits in the upper left. LiST, GBD Results / Compare and GBD Foresight sit across the lower half.</desc>
+
+  <rect width="980" height="660" rx="14" fill="#ffffff"/>
+
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #1f2937; }
+    .title { font-size: 24px; font-weight: 700; }
+    .subtitle { font-size: 13px; fill: #4b5563; }
+    .axis-title { font-size: 13px; font-weight: 700; fill: #374151; }
+    .axis-label { font-size: 12.5px; fill: #4b5563; }
+    .quadrant { font-size: 11px; fill: #9ca3af; font-weight: 700; letter-spacing: 0.6px; }
+    .tool { font-size: 16px; font-weight: 700; }
+    .note { font-size: 11.5px; fill: #4b5563; }
+    .foot { font-size: 11.5px; fill: #6b7280; }
+  </style>
+
+  <!-- title -->
+  <text x="40" y="36" class="title">Where lemur sits among related tools</text>
+  <text x="40" y="60" class="subtitle">Qualitative positioning by documented scope and output (accessed December 2026); distances are not a quality ranking.</text>
+
+  <!-- highlighted lemur quadrant -->
+  <rect x="501" y="100" width="409" height="222.5" fill="#eff6ff"/>
+
+  <!-- quadrant guides -->
+  <line x1="500" y1="100" x2="500" y2="545" stroke="#e5e7eb" stroke-width="1.2" stroke-dasharray="5 5"/>
+  <line x1="90" y1="322.5" x2="910" y2="322.5" stroke="#e5e7eb" stroke-width="1.2" stroke-dasharray="5 5"/>
+
+  <!-- axes -->
+  <line x1="90" y1="545" x2="90" y2="100" stroke="#374151" stroke-width="1.4"/>
+  <polygon points="90,90 85,103 95,103" fill="#374151"/>
+  <line x1="90" y1="545" x2="910" y2="545" stroke="#374151" stroke-width="1.4"/>
+  <polygon points="920,545 907,540 907,550" fill="#374151"/>
+
+  <!-- quadrant labels -->
+  <text x="106" y="121" class="quadrant">HEALTH IMPACT ASSESSMENT</text>
+  <text x="894" y="121" class="quadrant" text-anchor="end">LIFE-TABLE SCENARIO ANALYSIS</text>
+  <text x="106" y="533" class="quadrant">INTERVENTION / BURDEN MODELLING</text>
+  <text x="894" y="533" class="quadrant" text-anchor="end">CAUSE-REDUCTION LE CALCULATORS</text>
+
+  <!-- axis labels -->
+  <text x="100" y="88" class="axis-label">Life expectancy + decomposition</text>
+  <text x="100" y="563" class="axis-label">Deaths, burden, forecasts</text>
+  <text x="44" y="322" class="axis-title" text-anchor="middle" transform="rotate(-90 44 322)">Returned output</text>
+
+  <text x="90" y="585" class="axis-label">Intervention coverage / risk-factor change</text>
+  <text x="910" y="585" class="axis-label" text-anchor="end">Cause- or age-specific mortality reduction</text>
+  <text x="490" y="609" class="axis-title" text-anchor="middle">Scenario input</text>
+
+  <!-- lemur -->
+  <circle cx="790" cy="165" r="18" fill="none" stroke="#93c5fd" stroke-width="2"/>
+  <circle cx="790" cy="165" r="12" fill="#1d4ed8" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="762" y="139" class="tool" text-anchor="end">lemur</text>
+  <text x="762" y="157" class="note" text-anchor="end">bundled GBD 2023: 216 locations, 1990-2023</text>
+  <text x="762" y="173" class="note" text-anchor="end">cause- or age-specific percentage scenarios</text>
+  <text x="762" y="189" class="note" text-anchor="end">life expectancy + age/cause decomposition</text>
+  <text x="762" y="205" class="note" text-anchor="end">region, sex and time comparisons</text>
+
+  <!-- DYNAMO-HIA -->
+  <circle cx="225" cy="215" r="10" fill="#d97706" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="249" y="203" class="tool">DYNAMO-HIA</text>
+  <text x="249" y="221" class="note">risk-factor trajectories (smoking, BMI, alcohol)</text>
+  <text x="249" y="237" class="note">Markov disease and mortality simulation</text>
+  <text x="249" y="253" class="note">life expectancy, disease-free LE, prevalence over time</text>
+
+  <!-- PROLONGER -->
+  <circle cx="690" cy="300" r="10" fill="#0f766e" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="714" y="288" class="tool">PROLONGER</text>
+  <text x="714" y="306" class="note">local mortality data upload</text>
+  <text x="714" y="322" class="note">5-20% single-cause reduction</text>
+  <text x="714" y="338" class="note">lives saved, LE gain, maps</text>
+
+  <!-- LiST -->
+  <circle cx="185" cy="425" r="10" fill="#7c3aed" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="209" y="413" class="tool">LiST</text>
+  <text x="209" y="431" class="note">intervention coverage scale-up (MNCH&amp;N)</text>
+  <text x="209" y="447" class="note">coverage x effectiveness x affected fraction</text>
+  <text x="209" y="463" class="note">lives saved, mortality rates, stillbirths</text>
+
+  <!-- GBD Foresight -->
+  <circle cx="615" cy="390" r="10" fill="#475569" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="639" y="381" class="tool">GBD Foresight</text>
+  <text x="639" y="399" class="note">2022-2050 forecasts</text>
+  <text x="639" y="415" class="note">pre-specified risk-factor scenarios</text>
+
+  <!-- GBD Results / Compare -->
+  <circle cx="430" cy="500" r="10" fill="#64748b" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="454" y="493" class="tool">GBD Results / Compare</text>
+  <text x="454" y="511" class="note">observed estimates 1990-2023</text>
+  <text x="454" y="527" class="note">no user-defined scenario</text>
+
+  <!-- footnote -->
+  <text x="40" y="641" class="foot">Data portals without a scenario engine (HMD, UN WPP, WHO GHO) sit outside this map: they supply observed estimates only.</text>
+</svg>

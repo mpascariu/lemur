@@ -1,0 +1,42 @@
+flowchart TB
+  %% Ghost spacer nodes keep all five subgraphs the same width so their left edges align.
+  subgraph L["lemur: direct mortality scenario"]
+    direction LR
+    L1["Bundled GBD 2023 life table + COD"] --> L2["User selects region, sex, year, ages, causes, % change"]
+    L2 --> L3["Recompute cause-specific and all-cause qx"]
+    L3 --> L4["Change in e(x) + age/cause decomposition of change in e(0)"]
+    L4 ~~~ LX["XXXXXXXXXXXXXXXXXXXXXXX"]:::ghost
+  end
+  subgraph S["LiST: intervention coverage"]
+    direction LR
+    S1["Baseline coverage, mortality, causes"] --> S2["Scale up MNCH and nutrition intervention coverage"]
+    S2 --> S3["Coverage x effectiveness x affected fraction"]
+    S3 --> S4["Cause-specific neonatal/child/maternal mortality and stillbirths"]
+    S4 --> S5["Lives saved / deaths averted"]
+  end
+  subgraph D["DYNAMO-HIA: risk-factor pathway"]
+    direction LR
+    D1["Risk-factor prevalence, disease incidence, relative risks, mortality"] --> D2["Policy changes risk-factor trajectories"]
+    D2 --> D3["Markov disease and mortality simulation over time"]
+    D3 --> D4["Life expectancy, disease-free life expectancy, prevalence"]
+    D4 ~~~ DX["XXXXXXXXXXXXXXXXXXXXXXX"]:::ghost
+  end
+  subgraph G["IHME GBD tools: estimates and forecasts"]
+    direction LR
+    G1["GBD estimates 1990-2023"] --> G2["Results / Compare: query, chart, download"]
+    G2 ~~~ GX["XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"]:::ghost
+    G3["GBD forecasts 2022-2050"] --> G4["Foresight: reference and alternative scenarios"]
+  end
+  subgraph P["PROLONGER: local cause reduction"]
+    direction LR
+    P1["Upload local mortality and population"] --> P2["One cause, fixed 5/10/15/20% reduction"]
+    P2 --> P3["LISSO simulation + Chiang life table"]
+    P3 --> P4["Lives saved, life-expectancy gain, maps"]
+    P4 ~~~ PX["XXXXXXXXXXXXXXXXXXXXXXX"]:::ghost
+  end
+  L ~~~ S
+  S ~~~ D
+  D ~~~ G
+  G ~~~ P
+  classDef ghost fill:none,stroke:none,color:transparent
+  style L fill:#e0f2fe,stroke:#2563eb,stroke-width:2px
