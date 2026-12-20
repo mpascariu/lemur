@@ -6,7 +6,7 @@
 
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://www.tidyverse.org/lifecycle/#stable)
-[![version](https://img.shields.io/badge/version-2.2.1-blue.svg)](https://github.com/mpascariu/lemur/blob/main/DESCRIPTION)
+[![version](https://img.shields.io/badge/version-2.2.2-blue.svg)](https://github.com/mpascariu/lemur/blob/main/DESCRIPTION)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24270032.svg)](https://doi.org/10.5281/zenodo.24270032)
 [![issues](https://img.shields.io/github/issues-raw/mpascariu/lemur.svg)](https://github.com/mpascariu/lemur/issues)
 [![license](https://img.shields.io/badge/License-GNU%20GPLv3-blue.svg)](https://github.com/mpascariu/lemur/blob/master/LICENSE)
